@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Punith.dev</title>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+/>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <%- include("partials/navbar.ejs") %>
+
+  <section class="resume-section">
+    <h1 class="resume-title">Resume</h1>
+
+    <!-- Work Experience -->
+    <div class="resume-category">
+      <h2>Work Experience</h2>
+      <div class="resume-item">
+        <div class="resume-year">2025 - Present</div>
+        <div class="resume-detail">
+          <h3>Artificial Intelligence and Machine Learning</h3>
+          <p>Currently Learning AIML Concepts and Trying To Build Real Word Projects</p>
+        </div>
+      </div>
+      <div class="resume-item">
+        <div class="resume-year">2025 - Present</div>
+        <div class="resume-detail">
+          <h3>Full Stack Developer </h3>
+          <p>Worked on building scalable web applications using MERN stack, integrating APIs, and optimizing UI/UX.</p>
+        </div>
+      </div>
+
+      <div class="resume-item">
+        <div class="resume-year">2024 - 2025</div>
+        <div class="resume-detail">
+          <h3>Freelance Developer</h3>
+          <p>Developed responsive front-end websites and handled backend deployments for small businesses .</p>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <!-- Education -->
+    <div class="resume-category">
+      <h2>Education</h2>
+      <div class="resume-item">
+        <div class="resume-year">2024 - 2028</div>
+        <div class="resume-detail">
+          <h3>NMIT | B.E in AI & ML</h3>
+          <p>Currently pursuing B.E in Artificial Intelligence and Machine Learning with a focus on backend and data-driven projects, <b>CGPA</b>:9.0</p>
+        </div>
+      </div>
+
+      <div class="resume-item">
+        <div class="resume-year">2022 - 2024</div>
+        <div class="resume-detail">
+          <h3>Pre-University | PCMCs</h3>
+          <p>Completed pre-university studies with strong fundamentals in computer science and mathematics,-<b>95%</b></p>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <!-- Skills -->
+    <div class="resume-category">
+      <h2>Skills & Expertise</h2>
+      <ul class="skills-list">
+        <li>JavaScript (ES6+)</li>
+        <li>Node.js & Express.js</li>
+        <li>React.js (MERN)</li>
+        <li>Python (AI/ML)</li>
+        <li>MongoDB & SQL</li>
+        <li>GitHub, REST APIs</li>
+      </ul>
+    </div>
+  </section>
+
+<%- include("partials/footer.ejs") %>
+</body>
+</html>

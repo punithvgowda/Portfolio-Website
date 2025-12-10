@@ -1,0 +1,169 @@
+
+.navcontainer {
+  display: flex;
+  border: 2px solid rgb(255, 255, 255);
+  width: 100%;
+  height: 60px;
+  justify-content: space-between; 
+  align-items: center;
+  background-color: #ffffff;
+  padding: 0;
+  position: fixed;        
+  width: 100%;            
+  z-index: 1000;
+  animation: slideDown 1s ease-out 0s 1;
+}
+
+.nav a {
+  font-size: 26px;
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  color: black;
+}
+
+.nav a:hover {
+  color: rgb(244, 61, 61);
+ animation: font 0.2s linear forwards;
+
+  
+}
+.logo {
+ display:flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 25px;
+
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+}
+
+
+.logo-img {
+  width: 45px;
+  height:45px;
+  border-radius: 50%; 
+  background-color: white; 
+  padding: 5px;
+}
+
+
+.logo-text {
+  font-size: 1.5rem;
+  color: #00bcd4;
+  font-weight: bold;
+}
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes font{
+  0%{
+    font-size:26px ;
+  
+    
+  }
+  100%{
+     font-size: 28px;
+    
+  }
+}
+.resume-section {
+  max-width: 1000px;
+  margin: 120px auto 80px;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.resume-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #000;
+}
+
+.resume-category {
+  margin-bottom: 60px;
+}
+
+.resume-category h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #ddd;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.resume-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.resume-year {
+  width: 25%;
+  font-weight: 500;
+  color: #444;
+}
+
+.resume-detail {
+  width: 70%;
+}
+
+.resume-detail h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.resume-detail p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Skills */
+.skills-list {
+  list-style: disc;
+  padding-left: 40px;
+  color: #444;
+  font-size: 15px;
+}
+
+.skills-list li {
+  margin-bottom: 8px;
+}
+
+/* Horizontal line style */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 50px 0;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .resume-item {
+    flex-direction: column;
+  }
+  .resume-year,
+  .resume-detail {
+    width: 100%;
+  }
+  .resume-year {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+}
